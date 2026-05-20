@@ -1,16 +1,74 @@
-## Hi there 👋
+<h3 align="center">
+Web / Full-Stack Developer • DevOps • SOC & Cybersecurity Fundamentals
+</h3>
 
-<!--
-**MarkLumaino/MarkLumaino** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+<p align="center">
+Building scalable applications, cloud-hosted systems, and production-ready web solutions.
+</p>
 
-Here are some ideas to get you started:
+<p align="center">
+<a href="mailto:marklumaino@gmail.com">Email</a> •
+<a href="https://github.com/MarkLumaino">GitHub</a> •
+<a href="https://www.linkedin.com/in/mark-lumaino-ba505a235/">LinkedIn</a>
+</p>
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+---
+
+## 👨‍💻 About Me
+
+- 💼 Web App Engineer / Team Lead / Full Stack Developer
+- 🚀 5+ years of experience building production web applications
+- 🐳 Strong DevOps exposure including Docker, CI/CD, and Linux deployment
+- 💻 Experience with modern web technologies and scalable systems
+- 🔐 Knowledge of SOC and Cybersecurity fundamentals
+- 🌍 Cebu, Philippines
+
+---
+
+## 🛠 Tech Stack
+
+### Frontend
+
+![NextJS](https://img.shields.io/badge/Next.js-black?style=for-the-badge&logo=nextdotjs)
+![Nuxt](https://img.shields.io/badge/Nuxt.js-00DC82?style=for-the-badge&logo=nuxtdotjs)
+![Vue](https://img.shields.io/badge/Vue.js-35495E?style=for-the-badge&logo=vuedotjs)
+![Javascript](https://img.shields.io/badge/Javascript-F7DF1E?style=for-the-badge&logo=javascript)
+![HTML](https://img.shields.io/badge/HTML-E34F26?style=for-the-badge&logo=html5)
+![CSS](https://img.shields.io/badge/CSS-1572B6?style=for-the-badge&logo=css3)
+
+### Backend
+
+![Laravel](https://img.shields.io/badge/Laravel-FF2D20?style=for-the-badge&logo=laravel)
+![NestJS](https://img.shields.io/badge/NestJS-E0234E?style=for-the-badge&logo=nestjs)
+![REST API](https://img.shields.io/badge/API-REST-blue?style=for-the-badge)
+
+### CMS
+
+![WordPress](https://img.shields.io/badge/WordPress-21759B?style=for-the-badge&logo=wordpress)
+![Elementor](https://img.shields.io/badge/Elementor-92003B?style=for-the-badge&logo=elementor)
+
+### DevOps & Cloud
+
+![Docker](https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker)
+![AWS](https://img.shields.io/badge/AWS-FF9900?style=for-the-badge&logo=amazonaws)
+![GitHub Actions](https://img.shields.io/badge/Github_Actions-2088FF?style=for-the-badge&logo=githubactions)
+![Linux](https://img.shields.io/badge/Linux-FCC624?style=for-the-badge&logo=linux)
+![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git)
+
+---
+
+## 📫 Contact
+
+📍 Cebu, Philippines
+
+📧 Email: marklumaino@gmail.com
+
+🐙 GitHub: https://github.com/MarkLumaino
+
+💼 LinkedIn: https://www.linkedin.com/in/mark-lumaino-ba505a235/
+
+---
+
+<p align="center">
+Always learning • Always building
+</p>
