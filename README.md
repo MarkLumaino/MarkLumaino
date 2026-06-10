@@ -21,7 +21,6 @@ Building scalable applications, cloud-hosted systems, and production-ready web s
 - 🐳 Strong DevOps exposure including Docker, CI/CD, and Linux deployment
 - 💻 Experience with modern web technologies and scalable systems
 - 🔐 Knowledge of SOC and Cybersecurity fundamentals
-- 🌍 Cebu, Philippines
 
 ---
 
@@ -58,8 +57,6 @@ Building scalable applications, cloud-hosted systems, and production-ready web s
 ---
 
 ## 📫 Contact
-
-📍 Cebu, Philippines
 
 📧 Email: marklumaino@gmail.com
 
